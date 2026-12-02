@@ -1,0 +1,603 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-02T23:43:15+00:00",
+  "title": "Design System: Health Helper",
+  "extensions": {
+    "colorMeta": {
+      "wall": {
+        "role": "neutral",
+        "displayName": "Exam-Room Wall",
+        "canonical": "#e6e9ec",
+        "tonalRamp": [
+          "#0a0b0c",
+          "#242526",
+          "#404244",
+          "#5f6164",
+          "#808385",
+          "#a3a5a7",
+          "#c8c9cb",
+          "#edeef0"
+        ]
+      },
+      "box": {
+        "role": "neutral",
+        "displayName": "Light Box White",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "frame-mat": {
+        "role": "neutral",
+        "displayName": "Frame Mat",
+        "canonical": "#f7f9fb",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#242526",
+          "#414243",
+          "#606163",
+          "#818284",
+          "#a4a5a6",
+          "#c8c9ca",
+          "#eeeeef"
+        ]
+      },
+      "ink": {
+        "role": "primary",
+        "displayName": "Chart Ink",
+        "canonical": "#121417",
+        "tonalRamp": [
+          "#0a0b0c",
+          "#242527",
+          "#404245",
+          "#5f6165",
+          "#808286",
+          "#a3a5a8",
+          "#c8c9cc",
+          "#edeef0"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Secondary Ink",
+        "canonical": "#474d55",
+        "tonalRamp": [
+          "#0a0b0e",
+          "#222529",
+          "#3e4248",
+          "#5c6269",
+          "#7d838b",
+          "#a0a5ac",
+          "#c5c9cf",
+          "#eceff2"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#d5d9de",
+        "tonalRamp": [
+          "#0a0b0c",
+          "#242527",
+          "#404245",
+          "#5e6165",
+          "#7f8387",
+          "#a2a5a9",
+          "#c7c9cc",
+          "#edeff0"
+        ]
+      },
+      "frame-line": {
+        "role": "neutral",
+        "displayName": "Frame Line",
+        "canonical": "#c9d0d7",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#222528",
+          "#3e4247",
+          "#5c6267",
+          "#7d8389",
+          "#a1a6ab",
+          "#c6cacd",
+          "#eceff1"
+        ]
+      },
+      "box-edge": {
+        "role": "neutral",
+        "displayName": "Box Edge",
+        "canonical": "#d0d5da",
+        "tonalRamp": [
+          "#0a0b0c",
+          "#232527",
+          "#3f4245",
+          "#5e6266",
+          "#7f8387",
+          "#a2a5a9",
+          "#c7c9cc",
+          "#edeff1"
+        ]
+      },
+      "tab-rule": {
+        "role": "neutral",
+        "displayName": "Tab Rule",
+        "canonical": "#c6ccd2",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#232528",
+          "#3f4246",
+          "#5d6267",
+          "#7e8388",
+          "#a1a6aa",
+          "#c6c9cd",
+          "#eceff1"
+        ]
+      },
+      "tab-preview": {
+        "role": "neutral",
+        "displayName": "Tab Preview",
+        "canonical": "#9aa2ab",
+        "tonalRamp": [
+          "#090b0e",
+          "#222529",
+          "#3e4348",
+          "#5b6269",
+          "#7c838b",
+          "#a0a6ac",
+          "#c5cacf",
+          "#eceff2"
+        ]
+      },
+      "red": {
+        "role": "secondary",
+        "displayName": "Duochrome Red",
+        "canonical": "#c8102e",
+        "tonalRamp": [
+          "#230000",
+          "#4f0007",
+          "#800118",
+          "#b4142a",
+          "#dd444b",
+          "#f67a78",
+          "#ffaba7",
+          "#ffdbd7"
+        ]
+      },
+      "red-tint": {
+        "role": "secondary",
+        "displayName": "Red Tint",
+        "canonical": "#fbe8eb",
+        "tonalRamp": [
+          "#0e0a0b",
+          "#2a2324",
+          "#4a3f41",
+          "#6b5d5f",
+          "#8d7e80",
+          "#aea1a3",
+          "#d0c6c8",
+          "#f4eced"
+        ]
+      },
+      "red-deep": {
+        "role": "secondary",
+        "displayName": "Deep Red",
+        "canonical": "#8e0b21",
+        "tonalRamp": [
+          "#1f0002",
+          "#470b11",
+          "#742025",
+          "#a4353b",
+          "#cb595b",
+          "#e58685",
+          "#feb2b0",
+          "#ffdfdd"
+        ]
+      },
+      "green": {
+        "role": "secondary",
+        "displayName": "Duochrome Green",
+        "canonical": "#1f7a3d",
+        "tonalRamp": [
+          "#001002",
+          "#022e11",
+          "#124f26",
+          "#24733c",
+          "#49955c",
+          "#7ab686",
+          "#a9d7b1",
+          "#d9f8de"
+        ]
+      },
+      "green-tint": {
+        "role": "secondary",
+        "displayName": "Green Tint",
+        "canonical": "#e5f3e9",
+        "tonalRamp": [
+          "#090c0a",
+          "#212723",
+          "#3c443f",
+          "#5a645d",
+          "#7a867e",
+          "#9ea8a1",
+          "#c4cbc6",
+          "#ebf0ec"
+        ]
+      },
+      "green-deep": {
+        "role": "secondary",
+        "displayName": "Deep Green",
+        "canonical": "#134d27",
+        "tonalRamp": [
+          "#020f05",
+          "#112c18",
+          "#264c30",
+          "#3d6e49",
+          "#5e906a",
+          "#88b191",
+          "#b3d3b9",
+          "#dff5e3"
+        ]
+      },
+      "blue": {
+        "role": "primary",
+        "displayName": "Optometry Blue",
+        "canonical": "#1f4fb8",
+        "tonalRamp": [
+          "#010826",
+          "#092153",
+          "#1b3c85",
+          "#2e5bba",
+          "#4d7ee0",
+          "#7aa4f5",
+          "#a8c9ff",
+          "#d7efff"
+        ]
+      },
+      "quiet-grey": {
+        "role": "neutral",
+        "displayName": "Quiet Grey",
+        "canonical": "#eef0f2",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#242526",
+          "#414243",
+          "#606163",
+          "#818284",
+          "#a4a5a6",
+          "#c8c9ca",
+          "#eeeeef"
+        ]
+      },
+      "doctor-tint": {
+        "role": "neutral",
+        "displayName": "Doctor Tint",
+        "canonical": "#e8eefb",
+        "tonalRamp": [
+          "#0a0b0e",
+          "#23252a",
+          "#3e424a",
+          "#5d616b",
+          "#7d828d",
+          "#a1a5ae",
+          "#c6c9d0",
+          "#eceef3"
+        ]
+      },
+      "lamp-glow": {
+        "role": "neutral",
+        "displayName": "Lamp Glow",
+        "canonical": "rgba(170, 200, 240, 0.55)",
+        "tonalRamp": [
+          "#050b15",
+          "#192637",
+          "#31435b",
+          "#4b6383",
+          "#6b84a6",
+          "#92a7c3",
+          "#bacbe1",
+          "#e4f0ff"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "chart-letter": {
+        "displayName": "Chart Letter",
+        "purpose": "The single giant chart \"E\" in the light box."
+      },
+      "chart-title": {
+        "displayName": "Chart Title",
+        "purpose": "HEALTH HELPER, chart row two, uppercase."
+      },
+      "chart-topic": {
+        "displayName": "Chart Topic",
+        "purpose": "The topic, chart row three, widely tracked uppercase."
+      },
+      "verdict-urgent": {
+        "displayName": "Verdict Urgent",
+        "purpose": "Get help now verdict, largest."
+      },
+      "verdict": {
+        "displayName": "Verdict",
+        "purpose": "Looking clear (ok) verdict title."
+      },
+      "verdict-doctor": {
+        "displayName": "Verdict Doctor",
+        "purpose": "See a doctor verdict, one step smaller."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section title of each panel."
+      },
+      "question": {
+        "displayName": "Question",
+        "purpose": "The current quiz question."
+      },
+      "sign-urgent": {
+        "displayName": "Sign Urgent",
+        "purpose": "Emergency sign rows, red."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Tip headings that shrink per row."
+      },
+      "sign": {
+        "displayName": "Sign",
+        "purpose": "Appointment sign rows."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Reading text; 62ch measure."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Buttons, tabs, counters, link titles."
+      },
+      "small": {
+        "displayName": "Small",
+        "purpose": "Repeated disclaimer under the quiz result; source URLs."
+      },
+      "rest-title": {
+        "displayName": "Rest Title",
+        "purpose": "Rest overlay title."
+      },
+      "disclaimer": {
+        "displayName": "Disclaimer",
+        "purpose": "Red disclaimer line in the light box."
+      },
+      "dialogue-title": {
+        "displayName": "Dialogue Title",
+        "purpose": "Heading of each dialogue."
+      },
+      "footer": {
+        "displayName": "Footer",
+        "purpose": "Credit line."
+      },
+      "speaker": {
+        "displayName": "Speaker",
+        "purpose": "Speaker name above a speech line."
+      },
+      "body-phone": {
+        "displayName": "Body Phone",
+        "purpose": "Root size under 560px."
+      }
+    },
+    "shadows": [
+      {
+        "name": "lightbox-frame-glow",
+        "value": "0 0 0 1px #c9d0d7, 0 0 0 7px #f7f9fb, 0 0 0 8px #c9d0d7, 0 0 70px 10px rgba(170, 200, 240, 0.55)",
+        "purpose": "Double hairline frame and even cool glow; the light box only."
+      },
+      {
+        "name": "panel-ring",
+        "value": "0 0 0 1px #d0d5da",
+        "purpose": "Single hairline ring on the content panel; no shadow."
+      },
+      {
+        "name": "focus-ring",
+        "value": "outline: 3px solid #1f4fb8; outline-offset: 3px; border-radius: 6px",
+        "purpose": "Global :focus-visible treatment."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "House ease for every transition and keyframe."
+      },
+      {
+        "name": "refocus",
+        "value": "@keyframes refocus { from { filter: blur(8px); opacity: 0.35; transform: scale(1.01); } to { filter: blur(0); opacity: 1; transform: none; } } 650ms",
+        "purpose": "Signature entrance on panels, quiz questions and the verdict."
+      },
+      {
+        "name": "refocus-chart",
+        "value": "900ms, delays 0 / 140 / 280 / 420ms",
+        "purpose": "Header chart rows coming into focus in sequence."
+      },
+      {
+        "name": "refocus-dialogue",
+        "value": "600ms, delay var(--i) * 90ms",
+        "purpose": "Dialogue lines focusing in turn."
+      },
+      {
+        "name": "tab-line",
+        "value": "transform and width, 500ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "The ink line sliding to the active tab."
+      },
+      {
+        "name": "tab-preview",
+        "value": "scaleX 0 to 1, 300ms",
+        "purpose": "2px grey hover preview line under an inactive tab."
+      },
+      {
+        "name": "rest-blur",
+        "value": "filter: blur(14px) saturate(0.6); transform: scale(0.98); 900ms",
+        "purpose": "The 20-second rest state on the whole app."
+      },
+      {
+        "name": "rest-in",
+        "value": "opacity 0 to 1, 600ms",
+        "purpose": "Rest overlay fade."
+      },
+      {
+        "name": "press",
+        "value": "scale(0.96-0.97), 160-200ms",
+        "purpose": "Button active state."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "animation/transition none; rest blur kept without scale",
+        "purpose": "prefers-reduced-motion: reduce."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone",
+        "value": "560px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Look Away Button",
+      "kind": "button",
+      "refersTo": "button-look-away",
+      "description": "Primary action: blurs the app for a 20-second rest. In the light box and again under the quiz verdict.",
+      "html": "<button class=\"ds-look-away\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" aria-hidden=\"true\"><path d=\"M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12Z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><circle cx=\"12\" cy=\"12\" r=\"3.2\" stroke=\"currentColor\" stroke-width=\"2\"/></svg>Look away · 20 s</button>",
+      "css": ".ds-look-away{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border:none;border-radius:999px;background:var(--ink,#121417);color:var(--box,#fff);font-family:\"Atkinson Hyperlegible Next\", system-ui, sans-serif;font-size:18px;font-weight:700;cursor:pointer;transition:transform 200ms cubic-bezier(0.16,1,0.3,1),background 200ms}.ds-look-away:hover{background:var(--blue,#1f4fb8);transform:translateY(-1px)}.ds-look-away:active{transform:scale(0.97)}.ds-look-away:focus-visible{outline:3px solid var(--blue,#1f4fb8);outline-offset:3px;border-radius:6px}"
+    },
+    {
+      "name": "Answer Buttons",
+      "kind": "button",
+      "refersTo": "button-answer",
+      "description": "Yes / No pair for the symptom quiz.",
+      "html": "<div class=\"ds-answers\"><button class=\"ds-answer ds-yes\">Yes</button><button class=\"ds-answer ds-no\">No</button></div>",
+      "css": ".ds-answers{display:flex;gap:14px}.ds-answer{flex:1;max-width:220px;padding:18px 20px;border-radius:14px;border:2px solid var(--ink,#121417);background:var(--box,#fff);color:var(--ink,#121417);font-family:\"Atkinson Hyperlegible Next\", system-ui, sans-serif;font-size:1.25rem;font-weight:800;cursor:pointer;transition:transform 160ms cubic-bezier(0.16,1,0.3,1),background 160ms,color 160ms}.ds-yes:hover{background:var(--ink,#121417);color:var(--box,#fff)}.ds-no:hover{background:#eef0f2}.ds-answer:active{transform:scale(0.96)}.ds-answer:focus-visible{outline:3px solid var(--blue,#1f4fb8);outline-offset:3px;border-radius:6px}"
+    },
+    {
+      "name": "Quiet Button",
+      "kind": "button",
+      "refersTo": "button-quiet",
+      "description": "Blue underlined text action, e.g. Take the test again.",
+      "html": "<button class=\"ds-quiet\">Take the test again</button>",
+      "css": ".ds-quiet{background:none;border:none;padding:6px 0;color:var(--blue,#1f4fb8);font-family:\"Atkinson Hyperlegible Next\", system-ui, sans-serif;font-size:18px;font-weight:700;text-decoration:underline;text-underline-offset:0.2em;cursor:pointer}.ds-quiet:focus-visible{outline:3px solid var(--blue,#1f4fb8);outline-offset:3px;border-radius:6px}"
+    },
+    {
+      "name": "Tab Bar",
+      "kind": "nav",
+      "refersTo": "tab",
+      "description": "Text tabs on a hairline baseline; a 2px grey preview line on hover and one 4px ink .tab-line that slides to the active tab over 500ms.",
+      "html": "<nav class=\"ds-tabs\"><button class=\"ds-tab\" aria-selected=\"true\">What to do</button><button class=\"ds-tab\" aria-selected=\"false\">When to see a doctor</button><button class=\"ds-tab\" aria-selected=\"false\">Symptom quiz</button><span class=\"ds-tab-line\" style=\"left:6px;width:96px\"></span></nav>",
+      "css": ".ds-tabs{position:relative;display:flex;flex-wrap:wrap;gap:4px 22px;padding:0 6px;border-bottom:1px solid #c6ccd2;font-family:\"Atkinson Hyperlegible Next\", system-ui, sans-serif}.ds-tab{position:relative;background:none;border:none;padding:12px 0 14px;font:inherit;font-size:18px;font-weight:700;color:var(--ink-2,#474d55);cursor:pointer;transition:color 200ms}.ds-tab::after{content:\"\";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:#9aa2ab;transform:scaleX(0);transition:transform 300ms cubic-bezier(0.16,1,0.3,1)}.ds-tab:hover,.ds-tab[aria-selected=\"true\"]{color:var(--ink,#121417)}.ds-tab:hover::after{transform:scaleX(1)}.ds-tab[aria-selected=\"true\"]::after{transform:scaleX(0)}.ds-tab:active{transform:translateY(1px)}.ds-tab:focus-visible{outline:3px solid var(--blue,#1f4fb8);outline-offset:3px;border-radius:6px}.ds-tab-line{position:absolute;bottom:0;height:4px;border-radius:4px 4px 0 0;background:var(--ink,#121417);transition:transform 500ms cubic-bezier(0.16,1,0.3,1),width 500ms cubic-bezier(0.16,1,0.3,1);pointer-events:none}"
+    },
+    {
+      "name": "Light Box Chart",
+      "kind": "custom",
+      "refersTo": "lightbox",
+      "description": "Signature header: shrinking chart rows with hairlines, duochrome bar and the red disclaimer line, in a double frame with the one even glow.",
+      "html": "<header class=\"ds-lightbox\"><div class=\"ds-chart\"><span class=\"ds-r1\">E</span><span class=\"ds-r2\">Health Helper</span><span class=\"ds-r3\">Screen time</span><span class=\"ds-r4\">Eye strain and back pain</span></div><div class=\"ds-duo\"><span></span><span></span></div><p class=\"ds-disclaimer\">This app is a school project. Always ask a doctor.</p></header>",
+      "css": ".ds-lightbox{background:var(--box,#fff);border-radius:8px;padding:44px 32px 32px;margin:10px;text-align:center;font-family:\"Atkinson Hyperlegible Next\", system-ui, sans-serif;color:var(--ink,#121417);box-shadow:0 0 0 1px #c9d0d7,0 0 0 7px #f7f9fb,0 0 0 8px #c9d0d7,0 0 70px 10px rgba(170,200,240,0.55)}.ds-chart{display:grid;justify-items:center}.ds-chart span{font-weight:800;line-height:1}.ds-r1{font-size:5rem;margin-bottom:14px}.ds-r2,.ds-r3,.ds-r4{width:100%;padding:12px 0}.ds-r2{font-size:2rem;letter-spacing:0.12em;text-transform:uppercase}.ds-r3{font-size:1rem;letter-spacing:0.3em;text-transform:uppercase;border-top:1px solid var(--rule,#d5d9de)}.ds-chart .ds-r4{font-size:1rem;font-weight:400;color:var(--ink-2,#474d55);line-height:1.4;border-top:1px solid var(--rule,#d5d9de);border-bottom:1px solid var(--rule,#d5d9de)}.ds-duo{display:flex;height:14px;max-width:420px;margin:26px auto 0;border-radius:3px;overflow:hidden}.ds-duo span{flex:1;background:var(--red,#c8102e)}.ds-duo span+span{background:var(--green,#1f7a3d)}.ds-disclaimer{margin:14px auto 0;max-width:560px;padding-top:12px;border-top:1px solid var(--rule,#d5d9de);color:var(--red,#c8102e);font-size:1.05rem;font-weight:800}"
+    },
+    {
+      "name": "Disclaimer Line",
+      "kind": "custom",
+      "refersTo": "disclaimer",
+      "description": "Red-ink line on a hairline rule inside the light box; no box, no tint.",
+      "html": "<p class=\"ds-disc\">This app is a school project. Always ask a doctor.</p>",
+      "css": ".ds-disc{margin:14px auto 24px;max-width:560px;padding-top:12px;border-top:1px solid var(--rule,#d5d9de);color:var(--red,#c8102e);font-family:\"Atkinson Hyperlegible Next\", system-ui, sans-serif;font-size:1.05rem;font-weight:800;text-align:center}"
+    },
+    {
+      "name": "Panel",
+      "kind": "card",
+      "refersTo": "panel",
+      "description": "Unlit white content surface: 8px corners, one hairline ring, no shadow.",
+      "html": "<main class=\"ds-panel\"><h2>What to do</h2><p>Short lead text for the section.</p></main>",
+      "css": ".ds-panel{background:var(--box,#fff);border-radius:8px;padding:40px 32px;box-shadow:0 0 0 1px #d0d5da;font-family:\"Atkinson Hyperlegible Next\", system-ui, sans-serif;color:var(--ink,#121417)}.ds-panel h2{margin:0 0 12px;font-size:2.2rem;font-weight:800;line-height:1.1}.ds-panel p{margin:0;color:var(--ink-2,#474d55)}"
+    },
+    {
+      "name": "Sign Rows",
+      "kind": "custom",
+      "refersTo": "sign-row-urgent",
+      "description": "When to see a doctor as hairline chart rows: emergency rows bigger and red, appointment rows smaller in ink. No tints, no icons.",
+      "html": "<div class=\"ds-signs-wrap\"><h3 class=\"ds-sh ds-urgent\">Get help immediately if…</h3><ul class=\"ds-signs ds-urgent\"><li>Sudden loss of vision</li><li>Severe eye pain</li></ul><h3 class=\"ds-sh\">Book an appointment if…</h3><ul class=\"ds-signs\"><li>Headaches most days</li><li>Back pain for weeks</li></ul></div>",
+      "css": ".ds-signs-wrap{font-family:\"Atkinson Hyperlegible Next\", system-ui, sans-serif;color:var(--ink,#121417)}.ds-sh{margin:34px 0 0;padding-bottom:8px;font-weight:800;font-size:1.15rem}.ds-sh.ds-urgent{margin-top:8px;color:var(--red,#c8102e);font-size:1.35rem}.ds-signs{list-style:none;margin:0;padding:0}.ds-signs li{padding:14px 0;border-top:1px solid var(--rule,#d5d9de);font-size:1.25rem;font-weight:700}.ds-signs li:last-child{border-bottom:1px solid var(--rule,#d5d9de)}.ds-signs.ds-urgent li{color:var(--red,#c8102e);font-size:clamp(1.5rem,3.6vw,2rem);font-weight:800;line-height:1.2}"
+    },
+    {
+      "name": "Verdict",
+      "kind": "card",
+      "refersTo": "verdict-urgent",
+      "description": "Quiz result: green for ok; red for See a doctor and, larger, Get help now.",
+      "html": "<div class=\"ds-verdicts\"><div class=\"ds-verdict ds-ok\"><p class=\"ds-vt\">Looking clear</p><p class=\"ds-vs\">Score 1 · urgent sign: no</p></div><div class=\"ds-verdict ds-doctor\"><p class=\"ds-vt\">See a doctor</p><p class=\"ds-vs\">Score 4 · urgent sign: no</p></div><div class=\"ds-verdict ds-urgent\"><p class=\"ds-vt\">Get help now</p><p class=\"ds-vs\">Score 3 · urgent sign: yes</p></div></div>",
+      "css": ".ds-verdicts{display:grid;gap:16px}.ds-verdict{border-radius:8px;padding:32px;border:2px solid;font-family:\"Atkinson Hyperlegible Next\", system-ui, sans-serif}.ds-verdict p{margin:0}.ds-vt{font-size:clamp(2rem,6vw,3.2rem);font-weight:800;line-height:1.05}.ds-vs{margin-top:12px!important;font-weight:700;font-variant-numeric:tabular-nums}.ds-ok{background:var(--green-tint,#e5f3e9);border-color:var(--green,#1f7a3d);color:#134d27}.ds-doctor,.ds-urgent{background:var(--red-tint,#fbe8eb);border-color:var(--red,#c8102e);color:#8e0b21}.ds-doctor .ds-vt{font-size:clamp(1.8rem,5vw,2.6rem)}.ds-urgent .ds-vt{font-size:clamp(2.6rem,8vw,4.4rem)}"
+    },
+    {
+      "name": "Chart List",
+      "kind": "custom",
+      "refersTo": "title",
+      "description": "Numbered tip rows that shrink per row, separated by hairlines.",
+      "html": "<ol class=\"ds-cl\"><li style=\"--i:0\"><span>1</span><div><h3>Follow 20-20-20</h3><p>Every 20 minutes, look 20 feet away.</p></div></li><li style=\"--i:1\"><span>2</span><div><h3>Sit up straight</h3><p>Keep the screen at eye level.</p></div></li></ol>",
+      "css": ".ds-cl{list-style:none;margin:0;padding:0;font-family:\"Atkinson Hyperlegible Next\", system-ui, sans-serif;color:var(--ink,#121417)}.ds-cl li{display:grid;grid-template-columns:auto 1fr;gap:4px 22px;align-items:baseline;padding:22px 0;border-top:1px solid var(--rule,#d5d9de)}.ds-cl li:last-child{border-bottom:1px solid var(--rule,#d5d9de)}.ds-cl span{font-weight:800;color:var(--ink-2,#474d55);font-variant-numeric:tabular-nums}.ds-cl h3{margin:0 0 6px;font-weight:800;line-height:1.15;font-size:max(1.3rem,calc(2.1rem - var(--i) * 0.2rem))}.ds-cl p{margin:0;color:var(--ink-2,#474d55)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Light-Box Eye Chart",
+    "overview": "Health Helper is an optician's eye chart read on a light box hung against a cool grey examination-room wall. Everything is near-black chart ink on clinical white, set in heavy rows of Atkinson Hyperlegible Next that step down in size, divided by hairline rules. Size carries meaning the way it does on a Snellen chart: the bigger the line, the more it matters, so the most serious warning signs and the most serious verdict are literally the largest text on their screen.\n\nThe duochrome test supplies the whole state language: red means see a doctor, green means fine, and nothing else. Within red, seriousness is told by size, not by a third colour. One optometry blue is reserved for focus, links and the step of the quiz you are on. The only light in the room is the light box: a double hairline frame with an even, cool glow spilling onto the wall. Everything else sits flat with a single hairline edge.\n\nMotion is a lens being adjusted. Surfaces arrive blurred and come into focus (the refocus keyframe) on load, on every tab change, on each quiz question and on the verdict. The primary action does the reverse: \"Look away · 20 s\" throws the whole app out of focus for a twenty-second rest, and it is offered again right after the quiz verdict. The app models what it preaches and never animates to hold attention.",
+    "keyCharacteristics": [
+      "White light box and white panel on a cool grey wall; near-black ink; small 8px corners.",
+      "Heavy (800) chart rows that shrink line by line, separated by hairline rules.",
+      "Red and green duochrome are the only state colours; blue only for focus, links and the current step.",
+      "Blur-to-focus \"refocus\" entrance; blur-out rest state.",
+      "One even, cool glow, on the light box only.",
+      "Readable from the back of a classroom: 18px base, 800-weight headings, high-contrast ink."
+    ],
+    "rules": [
+      {
+        "name": "The Duochrome Rule",
+        "body": "Red and green are the only state colours. Red is \"see a doctor\", green is \"fine\"; neither is decoration, and the duochrome bar under the chart is the only place they appear without a message. A more serious red is bigger, never a different hue.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Blue Rule",
+        "body": "Optometry blue marks where you are and where you can go: focus, links, the current step, the primary button's hover. It never fills a card or a heading.",
+        "section": "colors"
+      },
+      {
+        "name": "The Shrinking Rows Rule",
+        "body": "Anything that ranks steps down in size like chart lines: the header's four rows, the tip titles (`--i` index), the emergency signs over the appointment signs, and the urgent verdict over the doctor verdict. Bigger always means more important or more serious.",
+        "section": "typography"
+      },
+      {
+        "name": "The Heavy Ink Rule",
+        "body": "Headings are 800, never lighter. Contrast and weight do the work a decorative face would do elsewhere.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Lamp Rule",
+        "body": "Only the light box glows, and its glow is even and unoffset. No other element casts a shadow; edges are hairline rings.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** set every heading in Atkinson Hyperlegible Next at 800 and let size rank importance.",
+      "**Do** make the more serious item the bigger one (The Shrinking Rows Rule).",
+      "**Do** present lists as hairline-ruled chart rows (`rule`) rather than boxing or tinting each item.",
+      "**Do** keep tints for the quiz verdict, always paired with the 2px state border and deep text.",
+      "**Do** bring new surfaces in with the refocus keyframe and keep the 3px blue focus ring.",
+      "**Do** keep \"This app is a school project. Always ask a doctor.\" visible in the light box."
+    ],
+    "donts": [
+      "**Don't** introduce a third state colour; grade seriousness within red by size.",
+      "**Don't** use red or green for anything but their state meaning.",
+      "**Don't** use blue as a fill for cards, headings or buttons at rest.",
+      "**Don't** give anything but the light box a glow or a shadow.",
+      "**Don't** add icons to sign rows or put icons in tinted tiles.",
+      "**Don't** add motion that loops or holds attention; motion here is a single focus pull, the tab line's slide, or the rest blur."
+    ]
+  }
+}

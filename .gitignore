@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.DS_Store
+
+# Impeccable working files (keep design.json and surfaces/)
+.impeccable/mocks/
+.impeccable/review/
+.impeccable/questions/
+.impeccable/hook.cache.json
+.impeccable/payload*.json
+.impeccable/brief-body.md
+.impeccable/config.local.json
